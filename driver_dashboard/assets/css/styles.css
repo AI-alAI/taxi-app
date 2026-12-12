@@ -1,0 +1,154 @@
+:root {
+    --primary: #2c3e50;
+    --secondary: #00a8ff;
+    --success: #27ae60;
+    --warning: #f39c12;
+    --danger: #e74c3c;
+    --text-primary: #2d3436;
+  }
+  
+  /* Base Styles */
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: #f8f9fa;
+    min-height: 100vh;
+  }
+  
+  /* Sidebar */
+  .nav-sidebar {
+    width: 280px;
+    background: var(--primary);
+    position: fixed;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    z-index: 1000;
+    box-shadow: 2px 0 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+  }
+  
+  .nav-link {
+    padding: 12px 20px !important;
+    border-radius: 8px;
+    margin: 5px 15px;
+    transition: all 0.3s !important;
+  }
+  
+  .nav-link.active {
+    background: var(--secondary) !important;
+    color: #fff !important;
+  }
+  
+  /* Main Content */
+  .content-wrapper {
+    margin-right: 280px;
+    padding: 2rem;
+    min-height: 100vh;
+    transition: 0.3s;
+  }
+  
+  /* Cards */
+  .challenge-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+    border: none;
+  }
+  
+  .hover-scale:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+  }
+  
+  /* Progress Bars */
+  .progress {
+    height: 10px;
+    border-radius: 10px;
+    background: #f0f0f0;
+  }
+  
+  .progress-bar {
+    background: var(--secondary);
+    border-radius: 10px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 992px) {
+    .nav-sidebar {
+      right: -280px;
+    }
+    
+    .content-wrapper {
+      margin-right: 0;
+    }
+    
+    .sidebar-open .nav-sidebar {
+      right: 0;
+    }
+  }
+  
+  /* Status Items */
+  .status-item {
+    padding: 12px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  
+  /* Utility Classes */
+  .text-primary {
+    color: var(--primary) !important;
+  }
+  
+  .bg-primary {
+    background-color: var(--primary) !important;
+  }
+  /* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        height: 60px;
+        z-index: 1000;
+        display: flex;
+    }
+    
+    .sidebar-menu {
+        display: flex;
+        justify-content: space-around;
+        width: 100%;
+    }
+    
+    .menu-item {
+        flex-direction: column;
+        font-size: 0.8rem;
+    }
+    
+    .stat-card {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

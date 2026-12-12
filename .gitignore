@@ -1,0 +1,6 @@
+# Ignore local config file
+config.php
+
+# Ignore system files
+.DS_Store
+Thumbs.db
